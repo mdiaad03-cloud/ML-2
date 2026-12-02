@@ -54,8 +54,8 @@ ML-Capstone-Project/
 
 Open directly from this repository (no upload needed — the notebook reads the CSV from GitHub when it is not found locally):
 
-- **Stroke Prediction:** [Open in Colab](https://colab.research.google.com/github/mdiaad03-cloud/ML-Project/blob/main/notebooks/Stroke_Prediction_Real.ipynb)
-- **Telco Customer Churn:** [Open in Colab](https://colab.research.google.com/github/mdiaad03-cloud/ML-Project/blob/main/notebooks/Telco_Churn_Prediction.ipynb)
+- **Stroke Prediction:** [Open in Colab](https://colab.research.google.com/github/mdiaad03-cloud/ML-2/blob/main/notebooks/Stroke_Prediction_Real.ipynb)
+- **Telco Customer Churn:** [Open in Colab](https://colab.research.google.com/github/mdiaad03-cloud/ML-2/blob/main/notebooks/Telco_Churn_Prediction.ipynb)
 
 Then choose **Runtime → Run all**.
 
